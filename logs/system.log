@@ -1,0 +1,152 @@
+[2026-05-15 20:10:18] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:10:18] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:10:20] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:10:20] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:10:20] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:10:23] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:10:23] IP: ::1 | USER: guest | CMD: cd downloads
+[2026-05-15 20:10:23] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:10:23] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:10:24] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:10:24] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:10:24] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:10:27] IP: ::1 | USER: guest | CMD: cd ..
+[2026-05-15 20:10:27] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:10:27] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:10:29] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:10:30] IP: ::1 | USER: guest | CMD: cd projects
+[2026-05-15 20:10:30] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:10:30] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:10:31] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:10:31] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:10:31] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:10:35] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:10:35] IP: ::1 | USER: guest | CMD: cd web_terminal
+[2026-05-15 20:10:35] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:10:35] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:10:36] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:10:36] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:10:36] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:10:39] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:10:40] IP: ::1 | USER: guest | CMD: cat index.php
+[2026-05-15 20:10:40] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:10:40] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:10:43] IP: ::1 | USER: guest | CMD: cd ..
+[2026-05-15 20:10:43] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:10:43] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:10:45] IP: ::1 | USER: guest | CMD: cd ..
+[2026-05-15 20:10:45] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:10:45] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:10:47] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:10:47] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:10:47] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:10:51] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:10:52] IP: ::1 | USER: guest | CMD: cat readme.txt
+[2026-05-15 20:10:52] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:10:52] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:11:20] IP: ::1 | USER: guest | CMD: cat /var/log/system.log
+[2026-05-15 20:11:20] IP: ::1 | USER: guest | CMD: pwd
+[2026-05-15 20:11:20] IP: ::1 | USER: guest | CMD: whoami
+[2026-05-15 20:17:37] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:17:39] IP: ::1 | USER: guest | CMD: cd ..
+[2026-05-15 20:17:40] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:17:43] IP: ::1 | USER: guest | CMD: cd admin
+[2026-05-15 20:17:44] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:17:48] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:17:49] IP: ::1 | USER: guest | CMD: cat reminders.txt
+[2026-05-15 20:18:03] IP: ::1 | USER: guest | CMD: cd ../../var/tmp
+[2026-05-15 20:18:07] IP: ::1 | USER: guest | CMD: cd ../
+[2026-05-15 20:18:09] IP: ::1 | USER: guest | CMD: cd ..
+[2026-05-15 20:18:10] IP: ::1 | USER: guest | CMD: cd ..
+[2026-05-15 20:18:11] IP: ::1 | USER: guest | CMD: cd ..
+[2026-05-15 20:18:12] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:18:18] IP: ::1 | USER: guest | CMD: cd var
+[2026-05-15 20:18:19] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:18:22] IP: ::1 | USER: guest | CMD: cd tmp
+[2026-05-15 20:18:23] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:18:27] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:18:27] IP: ::1 | USER: guest | CMD: cat session_732
+[2026-05-15 20:18:30] IP: ::1 | USER: guest | CMD: clear
+[2026-05-15 20:19:03] IP: ::1 | USER: guest | CMD: cat /var/log/system.log
+[2026-05-15 20:19:31] IP: ::1 | USER: guest | CMD: cd ../../
+[2026-05-15 20:19:33] IP: ::1 | USER: guest | CMD: cd ..
+[2026-05-15 20:19:34] IP: ::1 | USER: guest | CMD: cd ..
+[2026-05-15 20:19:37] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:19:40] IP: ::1 | USER: guest | CMD: cd etc
+[2026-05-15 20:19:41] IP: ::1 | USER: guest | CMD: ls
+[2026-05-15 20:19:46] IP: ::1 | USER: guest | CMD: cat shadow
+[2026-05-15 20:20:02] IP: ::1 | USER: guest | CMD: sudo cat shadow
+[2026-05-15 20:20:06] IP: ::1 | USER: guest | CMD: sudo cat shadow
+[2026-05-15 20:20:13] IP: ::1 | USER: guest | CMD: sudo_auth password123 cat shadow
+[2026-05-15 20:20:20] IP: ::1 | USER: guest | CMD: cat shadow
+[2026-05-15 20:20:23] IP: ::1 | USER: guest | CMD: su root
+[2026-05-15 20:20:28] IP: ::1 | USER: guest | CMD: auth_root oatmeal-cookie
+[2026-05-15 20:20:31] IP: ::1 | USER: root | CMD: cat shadow
+[2026-05-15 20:33:15] IP: ::1 | USER: root | CMD: cd ..
+[2026-05-15 20:33:16] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:33:22] IP: ::1 | USER: root | CMD: cd var
+[2026-05-15 20:33:23] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:33:25] IP: ::1 | USER: root | CMD: cd log
+[2026-05-15 20:33:26] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:33:31] IP: ::1 | USER: root | CMD: cat syslog
+[2026-05-15 20:33:34] IP: ::1 | USER: root | CMD: cd ..
+[2026-05-15 20:33:35] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:33:37] IP: ::1 | USER: root | CMD: cd ..
+[2026-05-15 20:33:40] IP: ::1 | USER: root | CMD: cd etc
+[2026-05-15 20:33:40] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:33:44] IP: ::1 | USER: root | CMD: cat shadow
+[2026-05-15 20:36:18] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:36:21] IP: ::1 | USER: root | CMD: cat shadow
+[2026-05-15 20:36:29] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:36:32] IP: ::1 | USER: root | CMD: cat shadow
+[2026-05-15 20:37:15] IP: ::1 | USER: root | CMD: cat hostname
+[2026-05-15 20:37:19] IP: ::1 | USER: root | CMD: cat motd
+[2026-05-15 20:39:45] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:39:45] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:39:45] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:39:47] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:39:49] IP: ::1 | USER: root | CMD: cat shadow
+[2026-05-15 20:41:54] IP: ::1 | USER: root | CMD: cat shadow
+[2026-05-15 20:45:27] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:45:31] IP: ::1 | USER: root | CMD: cat shadow
+[2026-05-15 20:50:32] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:50:34] IP: ::1 | USER: root | CMD: cat shadow
+[2026-05-15 20:54:37] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:54:44] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:56:44] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:56:58] IP: ::1 | USER: root | CMD: sudo ls
+[2026-05-15 20:57:06] IP: ::1 | USER: root | CMD: sudo_auth password123 ls
+[2026-05-15 20:57:13] IP: ::1 | USER: root | CMD: sudo ls
+[2026-05-15 20:57:17] IP: ::1 | USER: root | CMD: sudo_auth password123 ls
+[2026-05-15 20:57:18] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:57:25] IP: ::1 | USER: root | CMD: cd ..
+[2026-05-15 20:57:27] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:57:31] IP: ::1 | USER: root | CMD: cd etc
+[2026-05-15 20:57:32] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:57:40] IP: ::1 | USER: root | CMD: cat passwd
+[2026-05-15 20:59:51] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 20:59:54] IP: ::1 | USER: root | CMD: ls
+[2026-05-15 21:00:07] IP: ::1 | USER: root | CMD: cat passwd
+[2026-05-15 21:00:16] IP: ::1 | USER: root | CMD: sudo cat passwd
+[2026-05-15 21:00:19] IP: ::1 | USER: root | CMD: sudo_auth password123 cat passwd
+[2026-05-15 21:00:31] IP: ::1 | USER: root | CMD: sudo cat passwd
+[2026-05-15 21:00:35] IP: ::1 | USER: root | CMD: sudo_auth password123 cat passwd
+[2026-05-16 14:27:57] IP: ::1 | USER: root | CMD: ls
+[2026-05-16 14:28:06] IP: ::1 | USER: root | CMD: exit
+[2026-05-16 14:28:08] IP: ::1 | USER: guest | CMD: ls
+[2026-05-16 14:28:11] IP: ::1 | USER: guest | CMD: cd ..
+[2026-05-16 14:28:12] IP: ::1 | USER: guest | CMD: cd ..
+[2026-05-16 14:28:14] IP: ::1 | USER: guest | CMD: ls
+[2026-05-16 14:28:15] IP: ::1 | USER: guest | CMD: cd home
+[2026-05-16 14:28:16] IP: ::1 | USER: guest | CMD: ls
+[2026-05-16 14:28:18] IP: ::1 | USER: guest | CMD: ls
+[2026-05-16 14:28:18] IP: ::1 | USER: guest | CMD: cd guest
+[2026-05-16 14:28:20] IP: ::1 | USER: guest | CMD: ls
+[2026-05-16 14:28:21] IP: ::1 | USER: guest | CMD: cd ..
+[2026-05-16 14:28:23] IP: ::1 | USER: guest | CMD: ls
+[2026-05-16 14:28:24] IP: ::1 | USER: guest | CMD: cd admin
+[2026-05-16 14:28:25] IP: ::1 | USER: guest | CMD: ls
+[2026-05-16 14:28:30] IP: ::1 | USER: guest | CMD: ls
+[2026-05-16 14:28:31] IP: ::1 | USER: guest | CMD: cat reminders.txt
+[2026-05-16 14:33:12] IP: ::1 | USER: guest | CMD: ls
+[2026-05-16 14:38:08] IP: ::1 | USER: guest | CMD: ls
